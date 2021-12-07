@@ -1,1 +1,3 @@
-Welcome to the CF wiki!
+**¡Bienvenido a la wiki de CheemsFire!**
+
+# ❓ Acerca de CheemsFire
